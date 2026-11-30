@@ -11,7 +11,7 @@ Building distributed backends in **Python** and **Rust**, and applying **compute
 [![Website](https://img.shields.io/badge/Portfolio-darixsamani.github.io-181717?style=for-the-badge&logo=github&logoColor=white)](https://darixsamani.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-darixsamani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darixsamani)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0001--0794--7120-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-0794-7120)
-[![X](https://img.shields.io/badge/X-@darixsamani1-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/darixsamani1)
+[![X](https://img.shields.io/badge/X-@darix_samani-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/darix_samani)
 [![YouTube](https://img.shields.io/badge/YouTube-@darixsamani-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@darixsamani)
 
 </div>
