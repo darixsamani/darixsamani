@@ -121,6 +121,9 @@ I'm a software engineer with production experience in web applications and async
 **📄 Publications**
 - *Computer Vision for Multi-Category African Plum (Safou) Defect Detection*, M.Sc. thesis, AIMS Rwanda, 2026. [DOI](https://doi.org/10.13140/RG.2.2.24966.54082)
 - *A New Mobile RF Drive Test Application*, Journal of Sensor Networks and Data Communications, 2023. [DOI](https://doi.org/10.33140/JSNDC.03.01.10)
+- *Conception et réalisation d'une plateforme de drive test basée sur une application Android*, M.Sc. thesis, ENSPM, 2022. [DOI](https://doi.org/10.13140/RG.2.2.25120.39680/1)
+
+
 
 ---
 
