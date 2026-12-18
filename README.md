@@ -135,7 +135,7 @@ I'm a software engineer with production experience in web applications and async
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Simparx**](https://github.com/darixsamani/simpar) | Paragraph recognition with morphological operations; next step is masks and deep learning for complex layouts | ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?logo=opencv&logoColor=white) ![scikit-image](https://img.shields.io/badge/-scikit--image-3776AB) |
+| [**Simparx**](https://github.com/darixsamani/simparx) | Paragraph recognition with morphological operations; next step is masks and deep learning for complex layouts | ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?logo=opencv&logoColor=white) ![scikit-image](https://img.shields.io/badge/-scikit--image-3776AB) |
 
 ---
 
